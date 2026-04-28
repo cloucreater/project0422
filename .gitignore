@@ -1,0 +1,12 @@
+# 前端依赖
+node_modules/
+dist/
+
+# 后端依赖/缓存
+venv/
+__pycache__/
+*.pyc
+
+# 上传文件、数据库
+luodian-backend-by/luodian-backend-by/fastapi_version/uploads/
+luodian-backend-by/luodian-backend-by/instance/
